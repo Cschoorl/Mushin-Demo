@@ -7,7 +7,7 @@ Simdemo af op 15 januari 2027, volledige demo op de SO-101 op 29 januari 2027. E
 | 0 | t/m 13 dec | Opzet | GPU-machine met RT-kaart bereikbaar, repo met deze structuur, accounts klaar, SO-101 besteld |
 | 1 | 14–18 dec | Isaac Lab, SO-101 in sim, steeltest | Arm beweegt correct in sim; besluit steelmodel staat in beslissingen.md |
 | 2 | 21–24 dec | Scène, stelengenerator, variaties, bak voor taak 3 | 16 omgevingen zichtbaar verschillend, camera's geven beeld, sim niet merkbaar trager |
-| 3 | 28 dec–1 jan | Taakspec (3 taken), beloning, teacher taak 1 | 20 testzinnen geven geldige taakspec; teacher taak 1 >70% met lopende band |
+| 3 | 28 dec–1 jan | Taakspec (3 taken), beloning, teacher taak 1 | 20 testzinnen geven geldige taakspec; teacher taak 1 >70% met lopende band; test C herhaald met een kopie van de echte config van taak 1 met `penalty_drop` positief, reviewer geeft NIET AKKOORD op alleen die fout |
 | 4 | 4–8 jan | Teacher taak 1 naar 95%, teachers taak 2 en 3 starten, testsets, dashboard | Taak 1 95% op testset, taak 2 en 3 >80%, goedkeuren in dashboard werkt |
 | 5 | 11–15 jan | Taak 2 en 3 naar 95%, hele flow, simvideo | Alle drie 95%; video van 90–120 s; tag `v0.1-sim` |
 | 6 | 18–22 jan | Student (3 taken) met DAgger, twijfeldetector, export, arm klaarzetten | Student dicht bij teachers op alle testsets; stap < 33 ms; arm gekalibreerd |
