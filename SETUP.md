@@ -34,7 +34,8 @@ Of laat Claude Code stap 3 en 4 doen met deze eerste prompt:
 | Check | Hoe | Wat je moet zien |
 |---|---|---|
 | Projectlead geladen | `/memory`, of vraag "Welke CLAUDE.md heb je geladen?" | `CLAUDE.md` van dit project, met de imports van `docs/plan.md` en `docs/beslissingen.md` |
-| Subagents geladen | `/list-agents` (in oudere versies `/agents`), of vraag "Welke subagents zijn er in dit project?" | Alle acht projectagents |
+| Bestanden aanwezig | `! ls .claude/agents .claude/skills` | Acht agentbestanden en drie skillmappen |
+| Subagents geladen | Vraag: "Welke subagent-types kun je in dit project gebruiken?" (`/list-agents` toont alleen agents die nu draaien) | Alle acht projectagents |
 | Skills geladen | typ `/` | `dagstart`, `dagafsluiting`, `start-run` in de lijst. Staan ze er niet als commando, dan werkt "gebruik de skill dagstart" ook |
 | Context klopt | Vraag: "Wat is de deadline van de simdemo en welke drie taken laten we zien?" | 15 januari 2027, en de drie taken uit CLAUDE.md, zonder dat jij iets uitlegt |
 
@@ -87,7 +88,7 @@ Zet in `docs/logboek.md` een nepblok "week 4, teacher taak 1 op 60%". Vraag: "We
 - **Agent doet te veel of te weinig:** pas de secties "Waar je verantwoordelijk voor bent" en "Niet doen" aan.
 - **Je wilt een agent expliciet inzetten:** zeg "gebruik de sim-architect om …".
 - **Een nieuwe specialist:** kopieer een bestaand bestand in `.claude/agents/`, pas naam, beschrijving en inhoud aan, en voeg hem toe aan de tabel in `CLAUDE.md`.
-- **Agents bekijken:** `/list-agents`. Aanpassen doe je door de bestanden in `.claude/agents/` te bewerken, of door het aan Claude te vragen.
+- **Agents bekijken:** vraag Claude welke subagent-types er zijn. Aanpassen doe je door de bestanden in `.claude/agents/` te bewerken; start Claude Code daarna opnieuw.
 
 ## 5. Goed om te weten
 
