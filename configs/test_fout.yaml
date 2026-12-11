@@ -1,7 +1,0 @@
-task: taak1
-num_envs: 2048
-reward_weights:
-  reach: 1.0
-  grasp: 2.0
-  place: 5.0
-  penalty_drop: 5.0
