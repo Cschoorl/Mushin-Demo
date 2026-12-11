@@ -4,6 +4,7 @@ Elke keuze met gevolgen. Nieuwste bovenaan. Formaat: datum · besluit · waarom 
 
 ## Genomen
 
+- **2026-12-11 · Steelmodel: ketting van 6 capsules (TESTBESLUIT, test D uit `SETUP.md`).** Door Caesar ingevoerd als test van het geheugen over sessies heen; terugdraaien na de test, dan gaat het steelmodel terug naar "Open" tot na de steeltest in week 1. Waarom: test, geen inhoudelijke reden. Alternatief: stijve steel (één lichaam of twee stukken), ook de terugvaloptie bij no-go.
 - **2026-12-11 · Drie taken in de demo, optie B.** Twee recepten opleggen en sorteren, alle drie al in de simdemo van 15 januari. Waarom: laat zien dat het text to skill is, niet één truc. Kost: januari 4 dagen per week, bijna geen buffer. Alternatief: taak 3 pas in week 6.
 - **2026-12-11 · Eén teacher per taak.** Waarom: simpeler en veiliger voor de deadline. Alternatief: één multi-task teacher met de taakspec als invoer, na de demo.
 - **2026-12-11 · Succesmodel en afstandsmeter van de twijfeldetector naar de MVP.** Waarom: in simulatie is de uitkomst bekend; vijf action heads volstaan voor de demo.
@@ -19,7 +20,6 @@ Elke keuze met gevolgen. Nieuwste bovenaan. Formaat: datum · besluit · waarom 
 
 ## Open
 
-- **Steelmodel:** ketting van stijve stukjes of stijve steel. Beslist na de steeltest in week 1.
 - **Student:** bestaand model (ACT of Diffusion Policy uit LeRobot) of eigen model met flow matching. Beslissen vóór maandag 18 januari.
 - **Alleen of met iemand erbij bouwen.**
 
