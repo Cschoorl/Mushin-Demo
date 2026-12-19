@@ -30,6 +30,8 @@ Zo formuleren we het. Niet: "de robot weet wat hij al kan en wat hij nog moet le
 
 ## Onderdelen van het systeem
 
+De volledige bouwopdracht per onderdeel (input, wie doet het, output, bouw dit, klaar als) staat in `docs/onderdelen.md`; geef dat blok mee aan de subagent die het bouwt. Hieronder de korte versie.
+
 Elk onderdeel is los te bouwen, te testen en te vervangen. Alles hoort bij fase 1, behalve het verhuismodel. Verander de input of output van een onderdeel alleen in overleg, want andere onderdelen leunen erop.
 
 - **Opdracht begrijpen.** Spraak of tekst naar een taak en een doelobject. Kandidaten: Whisper en Qwen. Klaar als dezelfde opdracht steeds hetzelfde doelobject geeft en er bij twijfel een vraag volgt.
@@ -76,7 +78,7 @@ De mappen komen uit de eerdere bureaudemo. `envs/stem_place/` en `stemgen/` zijn
 - `eval/`, `docs/metrics.md` → eval-analist
 - `dashboard/`, `docs/ux.md`, `docs/api.md` → product-designer
 - `deploy/robot/`, `docs/hardware.md` → robot-engineer
-- `docs/plan.md`, `docs/beslissingen.md` → projectlead (jij)
+- `docs/plan.md`, `docs/beslissingen.md`, `docs/onderdelen.md` → projectlead (jij)
 - `docs/logboek.md` → projectlead, via `/dagafsluiting`
 
 ## Het team: wie doe je waarvoor
