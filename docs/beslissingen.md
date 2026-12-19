@@ -26,15 +26,15 @@ Het werkpaper is de bron van waarheid (https://claude.ai/artifact/3WKEpnw3NbpEJn
 
 ## Open
 
-- **Arm, gripper en camera's.** De handcamera moet van dichtbij scherp zien. De SO-101 was de keuze voor de bureaudemo.
-- **Basismodel:** MolmoAct2 (voorkeur), π0.5 of Ash-Droid. Beslist in stap 2. Ash-Droid is commercieel gratis tot $20 miljoen jaaromzet; de volledige licentietekst is nog niet gelezen.
-- **Detectiemodel:** welk open model vindt onze objecten betrouwbaar.
+- **Arm, gripper en camera's (vóór stap 1).** De handcamera moet van dichtbij scherp zien. De SO-101 was de keuze voor de bureaudemo.
+- **Basismodel:** MolmoAct2 (voorkeur), π0.5 of Ash-Droid. Beslist vóór stap 2. Ash-Droid is commercieel gratis tot $20 miljoen jaaromzet; een grote integrator kan daarboven zitten. Het heeft een eigen licentie, dus Apache 2.0 kan daar waarschijnlijk niet zomaar; check vóór publicatie. De volledige licentietekst is nog niet gelezen.
+- **Detectiemodel (vóór stap 3):** welk open model vindt onze objecten betrouwbaar.
 - **Isaac Lab 2.3 of 3.x.** De main-branch van Isaac Lab staat op 3.1.0 (gezien 2026-12-20). De officiële agent-skills zijn voor 3.x geschreven. `envs/` is nog leeg, dus overstappen kost nu weinig. De sim-architect checkt of 3.x stabiel genoeg is.
 - **Waar staat de code en hoe werken we samen in Git.**
-- **Wie bouwt welk onderdeel, en wanneer moet de demo af zijn.**
-- **Machineveiligheid:** welke wijzigingen in een werkcel vragen een nieuwe risicobeoordeling. Laten toetsen door een expert in machineveiligheid en CE-regels.
-- **Bestaat er al een model dat voorspelt of een skill een verhuizing overleeft?** Een korte zoekronde vond niets; grondig nazoeken.
-- **Wie bezit de data van partners, en mag Mushin erop trainen.**
+- **Wie bouwt welk onderdeel, en wanneer moet de demo af zijn (vóór stap 1).**
+- **Machineveiligheid (vóór stap 1):** welke wijzigingen in een werkcel vragen een nieuwe risicobeoordeling. Laten toetsen door een expert in machineveiligheid en CE-regels.
+- **Bestaat er al een model dat voorspelt of een skill een verhuizing overleeft?** Een korte zoekronde vond niets; een grondige literatuurcheck moet dat bevestigen vóór de benchmark op de echte arm.
+- **Wie bezit de data van partners, en mag Mushin erop trainen (vóór de eerste klantdata).** Data is pas een moat als Mushin die heeft én er volgens het contract op mag trainen.
 - **Indeling van de repo:** de mappen komen uit de bureaudemo.
 
 ## Vervallen (bureaudemo, tot 2026-12-12)

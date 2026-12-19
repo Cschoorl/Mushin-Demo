@@ -37,6 +37,17 @@ Het verhuismodel moet winnen van deze simpele voorspellers, anders is het niet n
 - het slagingspercentage uit de oude werkcel
 - een checklist van wijzigingen plus 10 echte tests
 
+## Wanneer we publiceren
+
+Dit zijn de publicatie-eisen van stap 7:
+
+- Het model verslaat de baselines op werkcellen die het nooit zag.
+- Het is getest op minstens één echte arm.
+- Iemand anders krijgt het werkend met alleen de README.
+- De beperkingen staan er eerlijk bij.
+
+Wint het model niet, dan publiceren we alleen de benchmark, met ons model als eerste baseline. Het eerste succesdoel is dat drie mensen buiten ons netwerk hun eigen model op de benchmark draaien; GitHub-sterren zijn bijvangst.
+
 ## Getallen zijn voorstellen
 
 Alle getallen en criteria hierboven (50 pogingen per model, maximaal 3 feedbackrondes, de omvang van de benchmark, het doel van 10 tests) zijn voorstellen, tot ze in het werkpaper onder "Besloten" staan.

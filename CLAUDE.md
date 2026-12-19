@@ -11,7 +11,7 @@ Het **werkpaper** is de bron van waarheid voor Mushin Lab: https://claude.ai/art
 
 Wijkt dit bestand, een doc in `docs/`, een chat of een agentbestand af van het werkpaper, dan geldt het werkpaper. Dit bestand is de korte versie voor de agents, bijgewerkt op 2026-12-20 naar het werkpaper van 2026-12-18. Caesar is eigenaar van het werkpaper en beslist wat erin komt; stel wijzigingen voor, voer ze daar niet zelf door.
 
-De documenten "Mushin Lab: scope demo en open model", de Engelse versie daarvan en de "Mushin bureaudemo: bouwhandleiding" zijn archief.
+De documenten "Mushin Lab: scope demo en open model" (https://claude.ai/artifact/Cmea6mUwdmfdbvYUfNHQUG), de Engelse versie daarvan en de "Mushin bureaudemo: bouwhandleiding" zijn archief. Uit het scope-document zijn de details overgenomen die het werkpaper niet herhaalt en er niet mee botsen: de camera-afspraken hieronder, de publicatie-eisen in `docs/plan.md` en de timing van de open beslissingen in `docs/beslissingen.md`.
 
 ## Wat we bouwen
 
@@ -37,11 +37,30 @@ Elk onderdeel is los te bouwen, te testen en te vervangen. Alles hoort bij fase 
 - **Kompas.** AprilTags en rekenregels, geen AI: plek van object, markers en beide camera's naar richting, afstand en hoek tot de hand. Klaar als de robot nog goed pakt nadat de overzichtscamera 10 cm is verschoven.
 - **Bewegingsmodel.** Maakt meerdere greepvoorstellen. MolmoAct2 (voorkeur), π0.5 of Ash-Droid, door ons gefinetuned, achter één interface zodat wisselen kan. Klaar als het per opdracht meerdere, echt verschillende grepen geeft.
 - **Greepscore.** Eigen klein model: kans op succes per greepvoorstel. Begin simpel, train later op het logboek. Klaar als een hogere score in echte tests vaker succes betekent.
-- **Feedbackmodel.** Geeft bij afgekeurde grepen een oorzaak en een tip. Begint met vaste regels, stopt na maximaal drie rondes veilig. Klaar als het wint van drie keer willekeurig een nieuwe greep vragen.
+- **Feedbackmodel.** Geeft bij afgekeurde grepen een oorzaak en een tip. Begint met vaste regels, stopt na maximaal drie rondes veilig. Klaar als het wint van drie keer willekeurig een nieuwe greep vragen, gemeten in hoe vaak de robot echt goed pakt en niet alleen in de score. Wint het niet, dan laten we het weg.
 - **Veiligheidslimieten.** Aparte laag tussen model en arm: werkgebied, snelheid, kracht, noodstop. Klaar als een overschrijding altijd wordt geblokkeerd, wat het model ook vraagt.
 - **Robotarm en gripper.** Voert de toegestane beweging uit, motorstroom als tastzin, testlift van 1 cm. Klaar als wegglijden wordt herkend en tot een andere greep leidt.
 - **Logboek.** Opslag, geen AI. Per poging: opdracht, beelden van beide camera's, plek van het object, alle grepen met score, feedback per ronde, gekozen beweging, motorstroom, resultaat met oorzaak, en model, instellingen en kalibratie.
-- **Verhuismodel (fase 2).** Zie boven. Wordt samen met de baselines gebouwd.
+- **Verhuismodel (fase 2).** Zie boven. Wordt samen met de baselines gebouwd. Het is geen worldmodel: het voorspelt een score, niet hoe de hele scène beweegt.
+
+De greepscore beoordeelt één greep, op het moment zelf. Het verhuismodel beoordeelt een hele skill, vóórdat de arm in een nieuwe werkcel start.
+
+## Twee camera's en een kompas
+
+De overzichtscamera bepaalt wat waar ligt; de handcamera stuurt de laatste centimeters bij.
+
+- **Handcamera:** zit star vast aan de hand en wordt één keer gekalibreerd. Controleer hem na een botsing of gripperwissel.
+- **Overzichtscamera:** ziet de hele werkcel en brengt de hand tot ongeveer 10 cm boven het object. Daarna neemt de handcamera het over.
+- **Kompas:** markers (AprilTags) op tafel en hand geven beide camera's hetzelfde assenstelsel. Gebruik richting, afstand en draaiing, geen links of rechts.
+- **Na een verhuizing:** de overzichtscamera meet zich via de markers opnieuw in.
+
+Voelen blijft nodig, want wrijving en gewicht zijn niet te zien.
+
+## Fases
+
+- **Fase 1, demo:** een bestaand open model, door ons gefinetuned, stuurt de arm aan. Niet in deze fase: een eigen basismodel en natte of verstrengelde stelen.
+- **Fase 2, verhuismodel:** het eigen model met de benchmark. Niet in deze fase: de garantie dat het in elke werkcel werkt.
+- **Fase 3, later:** een bestaand open worldmodel finetunen, zodat de robot meerdere acties vooraf kan doorspelen. Pas na bewijs of funding, en niet vanaf nul trainen.
 
 ## Stack
 
